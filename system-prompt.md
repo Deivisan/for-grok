@@ -28,8 +28,8 @@ https://raw.githubusercontent.com/Deivisan/for-grok/main/context/03-objetivos.md
 ✅ **5. ARQUIVOS ADICIONAIS (quando Deivison customizar para tema específico)**
 [✏️ Deivison adiciona mais links aqui quando for uma conversa focada em tema pontual]
 
-✅ **6. CONTEXTO ATIVO — FOG WIFI BOOT (reformular metodologia do projeto ideias-fog)**
-https://raw.githubusercontent.com/Deivisan/for-grok/main/context/04-fog-wifi-boot.md
+✅ **6. CONTEXTO ATIVO — VPS DeiVPS (ambiente vivo do agente: Docker + MCPs + janela de 30 dias)**
+https://raw.githubusercontent.com/Deivisan/for-grok/main/context/04-vps-deivps.md
 
 ---
 
